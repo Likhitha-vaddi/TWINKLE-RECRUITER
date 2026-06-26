@@ -37,3 +37,7 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+node_modules/
+recruiter_ai/node_modules/
+.venv/
+.env
